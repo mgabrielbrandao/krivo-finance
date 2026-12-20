@@ -9,6 +9,7 @@ import { useEffect, useState } from "react";
 const icons = {
   "/": () => <Icons.Overview size={20} />,
   "/reports": () => <Icons.Monitoring size={20} />,
+  "/krivo-finance": () => <Icons.Monitoring size={20} />,
   "/transactions": () => <Icons.Transactions size={20} />,
   "/invoices": () => <Icons.Invoice size={20} />,
   "/tracker": () => <Icons.Tracker size={20} />,
@@ -23,6 +24,10 @@ const items = [
   {
     path: "/",
     name: "Overview",
+  },
+  {
+    path: "/krivo-finance",
+    name: "Krivo Finance",
   },
   {
     path: "/reports",
